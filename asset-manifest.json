@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/billion/static/css/main.5565b836.css",
+    "main.js": "/billion/static/js/main.c8299ffb.js",
+    "index.html": "/billion/index.html",
+    "main.5565b836.css.map": "/billion/static/css/main.5565b836.css.map",
+    "main.c8299ffb.js.map": "/billion/static/js/main.c8299ffb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5565b836.css",
+    "static/js/main.c8299ffb.js"
+  ]
+}
